@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../../../../../../../../Shinoko/test/test.vcxproj" Id="91453c68-b5c3-4b1f-8915-e55a5bb552cb" />
+</Solution>
