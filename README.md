@@ -15,7 +15,7 @@ Free bans
 
 ## How do I update it?
 
-Copy [Dumper-7](https://github.com/Encryqed/Dumper-7) so that it begins generating the SDK after a delay or via hotkeys. Next, inject the resulting .dll into the game using any injector. Importantly, start the SDK generation only after the game has loaded—for example, at the main login screen. Load the resulting files into the Flavia project and fix any errors arising from discrepancies with the old SDK. It's easy!
+Copy [Dumper-7](https://github.com/Encryqed/Dumper-7) so that it begins generating the SDK after a delay or via hotkeys. Next, inject the resulting .dll into the game using any injector. Importantly start the SDK generation only after the game has loaded — for example, at the main login screen. Load the resulting files into the Flavia project and fix any errors arising from discrepancies with the old SDK. It's easy!
 
 ## Contributing
 
