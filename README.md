@@ -1,5 +1,7 @@
 # Flavia-Source 
 
+# Discord: discord.gg/MAfNE4rppc
+
 ## Functions:
 ESP 
 Aimbot
